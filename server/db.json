@@ -1,0 +1,11 @@
+{
+  "products": [
+    {
+      "id": "75bcc74e-72a1-43a7-aa7e-79cb6b72c414",
+      "name": "Quần đùi",
+      "price": 5000,
+      "description": "Mô tả quần đùi",
+      "imageUrl": "https://res.cloudinary.com/dsdip4y4u/image/upload/v1759238234/cegyw9e7c9sq2bcmoo6f.jpg"
+    }
+  ]
+}
